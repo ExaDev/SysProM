@@ -1,3 +1,57 @@
+## [1.29.0](https://github.com/ExaDev/SysProM/compare/v1.28.3...v1.29.0) (2026-12-21)
+
+### Features
+
+* **web:** add countEdgeCrossings topology metric ([a300050](https://github.com/ExaDev/SysProM/commit/a3000507a237bfbc986e0e15a3579092e1df4cdf))
+* **web:** add ELK layered layout with orthogonal edge routing ([5c1c37d](https://github.com/ExaDev/SysProM/commit/5c1c37d39c10cce938dab0611cd54762998a2af0))
+* **web:** add refinement, emergent, and subsystem graph layouts ([5161163](https://github.com/ExaDev/SysProM/commit/5161163aca7b431c05be50a22a8dc5d3ae679ae8))
+* **web:** add vanilla-extract theme and global styles ([3e8e33b](https://github.com/ExaDev/SysProM/commit/3e8e33bb6912af606494c0e8cb71f1396d3bc693))
+* **web:** interactive Cytoscape graph with ELK, fcose, and trace layouts ([3bcfc1b](https://github.com/ExaDev/SysProM/commit/3bcfc1b34041cdf386a95c9649ba11d14ca9e463))
+* **web:** load and validate SysProM documents ([bd4e900](https://github.com/ExaDev/SysProM/commit/bd4e900db88739b0e6d3dc5dec2b5020d25ca610))
+* **web:** render Mermaid graphs and trace ([a5bab18](https://github.com/ExaDev/SysProM/commit/a5bab186d2c1cb17e7203de3d879a70b21b4b133))
+* **web:** render stats, nodes, relationships panels ([9165cfc](https://github.com/ExaDev/SysProM/commit/9165cfca4ae1e979fe6fd1961e28cf9a98ae3233))
+* **web:** scaffold Vite + React + vanilla-extract viewer ([27b7f5f](https://github.com/ExaDev/SysProM/commit/27b7f5f6a44448db9ed76ebf1fec5bfc0bc3dfb7))
+
+### Bug Fixes
+
+* **core:** declare SysProMDocument and Node as named recursive types to stop declaration elision ([92441c8](https://github.com/ExaDev/SysProM/commit/92441c86617a9f9ac89e847d886961d27d75088c))
+* **web:** apply ELK node positions by id, not via the preset callback ([8a8b72d](https://github.com/ExaDev/SysProM/commit/8a8b72d6c1d958e5d4fb03ddb8ef3db69ff57799))
+* **web:** declare @vanilla-extract/css as a direct dependency ([5894b4c](https://github.com/ExaDev/SysProM/commit/5894b4c539821ce608c0c26eb25a7df1c4903ff5))
+* **web:** group orphan nodes by type around the periphery with labels ([d1bf246](https://github.com/ExaDev/SysProM/commit/d1bf246303d4a2300cb83bcb68a16c3404b50e0c))
+* **web:** include governance edges in emergent topology so nodes cluster instead of gridding ([3423bea](https://github.com/ExaDev/SysProM/commit/3423bea7b9446a01841a7dc031c15823473333c2))
+* **web:** place orphan nodes around the periphery instead of a grid square ([3b8db38](https://github.com/ExaDev/SysProM/commit/3b8db38f09b4a1fcc76f8040f0321c4d355a6328))
+* **web:** resolve ELK bundled UMD module under Vite ESM interop ([aaaedab](https://github.com/ExaDev/SysProM/commit/aaaedabed32e979ffba27eebd3c2dd78a75b4404))
+* **web:** stop node selection re-running non-trace graph layouts ([ae33f90](https://github.com/ExaDev/SysProM/commit/ae33f9068b96ed1bd7436c1230c919e4173283d4))
+* **web:** use literal theme tokens in Cytoscape canvas stylesheet ([a830209](https://github.com/ExaDev/SysProM/commit/a8302097ec0c88ea1fe18b4a28b18ff04853e9fe))
+
+### Performance Improvements
+
+* **web:** lazy-load mermaid and elkjs to shrink the initial bundle ([40c4bc5](https://github.com/ExaDev/SysProM/commit/40c4bc5976cb79184232cc8a884c8e4ae21086e2))
+
+### Code Refactoring
+
+* **core:** extract browser-safe pure library into @sysprom/core ([1047486](https://github.com/ExaDev/SysProM/commit/104748602bd58a470a91c1c49b309235ca57c8cc))
+
+### Documentation
+
+* **sysprom:** record monorepo and web viewer decision (DEC52) ([da3a274](https://github.com/ExaDev/SysProM/commit/da3a27444f7e934df9d4252937f5d033e82e36d6))
+
+### Tests
+
+* **core:** add regression test for recursive schema declaration elision ([ddc3b1e](https://github.com/ExaDev/SysProM/commit/ddc3b1ee01ff77e59b4aaa5ecd68fcf0cbbf1682))
+* **core:** relocate pure-logic tests to @sysprom/core ([80c102e](https://github.com/ExaDev/SysProM/commit/80c102e2fd55e5d293b755cb1f229d0c0537a841))
+* **web:** cover orphan-placement pure functions ([7e64404](https://github.com/ExaDev/SysProM/commit/7e64404bb2a4207798e16af23be6abf2108e85dd))
+* **web:** cover type-grouped orphan placement and clearance invariant ([ecde0bb](https://github.com/ExaDev/SysProM/commit/ecde0bbe7fa29f88e5a8e36c94fa63c5b1ecaa66))
+
+### Build System
+
+* **sysprom:** bundle @sysprom/core into the published package via tsdown ([1397217](https://github.com/ExaDev/SysProM/commit/139721737bab36489ba4e04a9102f03e75f2acac))
+* **workspace:** add pnpm workspace and @sysprom/core package ([c1ff10d](https://github.com/ExaDev/SysProM/commit/c1ff10dcc321e2af98bf1f0d177c5b8cd761b8fd))
+
+### Continuous Integration
+
+* **pages:** deploy the web viewer at root with TypeDoc docs at /docs ([7dec2b1](https://github.com/ExaDev/SysProM/commit/7dec2b13719c9ab78d3f26dcf38890c2daec86ac))
+
 ## [1.28.3](https://github.com/ExaDev/SysProM/compare/v1.28.2...v1.28.3) (2026-10-29)
 
 ### Documentation
